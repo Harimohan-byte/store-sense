@@ -369,4 +369,3 @@ store-sense/
 - **Built with:** [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), BoT-SORT, [OpenCV](https://opencv.org/), [Shapely](https://shapely.readthedocs.io/), [Pandas](https://pandas.pydata.org/), [Plotly](https://plotly.com/python/), [Streamlit](https://streamlit.io/).
 - **Team Cipher Cell:** Harimohan Mishra ([@Harimohan-byte](https://github.com/Harimohan-byte)), Bhavyaa Shree · IIIT Naya Raipur.
 
-[ADD: licence, for example MIT, if you want one]
