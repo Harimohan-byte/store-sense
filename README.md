@@ -1,3 +1,5 @@
+<p align="center"><img src="store-banner.png" alt="StoreSense, engineered by Harimohan Mishra and Bhavyaa Shree" width="100%"></p>
+
 <h1 align="center">StoreSense · Store Flow Analyzer</h1>
 
 <p align="center">
@@ -18,7 +20,15 @@
   <img src="docs/img/demo.gif" width="720" alt="StoreSense demo: tracked customers with trajectory trails">
 </p>
 
-> **Team Cipher Cell** · Harimohan Mishra, Bhavyaa Shree · IIIT Naya Raipur · 
+> **Team Cipher Cell** · Harimohan Mishra, Bhavyaa Shree · IIIT Naya Raipur
+
+<p align="center">
+  <a href="#1-the-problem"><kbd> Problem </kbd></a>
+  <a href="#3-how-it-works"><kbd> How it works </kbd></a>
+  <a href="#4-methods-in-detail"><kbd> Methods </kbd></a>
+  <a href="#7-run-it"><kbd> Run it </kbd></a>
+  <a href="#10-limitations-stated-honestly"><kbd> Limitations </kbd></a>
+</p>
 
 ---
 
@@ -36,6 +46,7 @@ A plain heat map shows **where people stood**, not **what to change**. StoreSens
 
 ## 2. Our idea: the store is a process
 
+> [!IMPORTANT]
 > **The store is a process. CCTV is the sensor. The BPM layer is the judge.**
 
 ```mermaid
@@ -68,6 +79,12 @@ flowchart LR
     K --> D["5. Dashboard<br/>Streamlit"]
     E --> D
     H --> D
+    classDef sense fill:#0f766e,stroke:#5eead4,color:#fff
+    classDef judge fill:#b45309,stroke:#fcd34d,color:#fff
+    classDef show fill:#6d28d9,stroke:#c4b5fd,color:#fff
+    class S,C sense
+    class Z,E,K judge
+    class H,J,D show
 ```
 
 | Layer | What it does | Main files |
@@ -180,6 +197,7 @@ Counter  -> Shelves   4        Door    -> Display   2
 Counter  -> Counter   3        Door    -> Shelves   2
 ```
 
+> [!NOTE]
 > Journeys are **within one camera**. On the demo clip, more than half of the cases touch only one zone, so we treat journey variants as indicative, not as a finished result.
 
 ### 4.6 Heat map
@@ -215,6 +233,7 @@ Counter   checkout        14         13.7        0.50    -0.63   OK         ok
 Shelves daily_need        10         15.0        0.38     1.75   OK         ok
 ```
 
+> [!WARNING]
 > The dwell norms are placeholder priors and the sample is one 60-second clip, so these scores demonstrate the **method**, not a verdict on the store.
 
 ### 4.8 From signal to action
@@ -369,3 +388,4 @@ store-sense/
 - **Built with:** [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), BoT-SORT, [OpenCV](https://opencv.org/), [Shapely](https://shapely.readthedocs.io/), [Pandas](https://pandas.pydata.org/), [Plotly](https://plotly.com/python/), [Streamlit](https://streamlit.io/).
 - **Team Cipher Cell:** Harimohan Mishra ([@Harimohan-byte](https://github.com/Harimohan-byte)), Bhavyaa Shree · IIIT Naya Raipur.
 
+<p align="center"><img src="signature.svg" alt="Engineered by Harimohan Mishra" width="100%"></p>
